@@ -1,0 +1,28 @@
+[
+  {
+    "Id": "sample000000000000000000000001",
+    "ClientName": "サンプル依頼者A",
+    "Platform": "Skeb",
+    "Amount": 12000,
+    "OrderDate": "2026-12-13T00:00:00",
+    "DueDate": "2026-12-20T00:00:00",
+    "Status": "清書中",
+    "RevisionCount": 1,
+    "UsageScope": "個人利用(SNSアイコン)",
+    "DeliveryMemo": "sample_a.png(3000x3000)",
+    "IsPaid": true
+  },
+  {
+    "Id": "sample000000000000000000000002",
+    "ClientName": "サンプル依頼者B",
+    "Platform": "pixivリクエスト",
+    "Amount": 8000,
+    "OrderDate": "2026-12-16T00:00:00",
+    "DueDate": "2026-12-27T00:00:00",
+    "Status": "ラフ提出",
+    "RevisionCount": 0,
+    "UsageScope": "個人利用(壁紙)",
+    "DeliveryMemo": "sample_b.png",
+    "IsPaid": true
+  }
+]
